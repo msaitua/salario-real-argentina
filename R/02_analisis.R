@@ -80,3 +80,4 @@ g2 <- ggplot(sectores, aes(indice_tiempo, salario_real, color = sector)) +
   theme_minimal()
 
 ggsave("output/salario_real_sectores.png", g2, width = 9, height = 5, dpi = 150)
+
