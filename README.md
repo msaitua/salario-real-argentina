@@ -16,6 +16,8 @@ diciembre de 2016? Análisis en R con datos oficiales del INDEC.
 1. Ambos índices se llevan a **diciembre de 2016 = 100**.
 2. Salario real = índice de salarios / IPC.
 
+![Salarios, precios y salario real](output/salarios_vs_ipc.png)
+
 ## Hallazgos
 - Según el índice total, el salario real alcanzó su **máximo en agosto de
   2017 (105)** y su **mínimo en marzo de 2024 (62,1)**: una caída de ~41%.
@@ -25,7 +27,9 @@ diciembre de 2016? Análisis en R con datos oficiales del INDEC.
   hasta 2023 y tuvieron una caída fuerte entre fines de 2023 y comienzos de
   2024. El sector público se recuperó menos que el privado.
 - La recuperación del índice total estuvo impulsada en buena parte por el
-  **privado no registrado**, que pasó de ~36 a ~95.
+  **privado no registrado**, que pasó de un mínimo de **36,0 (abril de 2024)**
+  a **94,8 (agosto de 2026)**, casi el nivel de diciembre de 2016. Los
+  sectores registrados siguen más lejos de ese nivel.
 
 ## Limitaciones
 - Son índices agregados: no miden el poder adquisitivo de una persona o un
